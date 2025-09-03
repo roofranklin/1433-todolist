@@ -8,6 +8,8 @@ minhaLista.adicionarTarefa("Revisar código");
 
 minhaLista.listarTarefas();
 
-minhaLista.marcarTarefaComoConcluida(5);
+minhaLista.marcarTarefaComoConcluida(2);
+
+minhaLista.removerTarefa(1);
 
 minhaLista.listarTarefas();
